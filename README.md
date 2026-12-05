@@ -88,7 +88,13 @@
 /sindresorhus/awesome)
 [![Slack@- [Queues](#queues)@- [Queues](#s](#trees@# Awesome Go
 /sindresorhus/awesome)
-[![Slack@- [Trees](#trees@# Awesome Go
+[![Slack@- [Trees](#@- [Trees](#trees@# Awesome Go
+/sindresorhus/awesome)
+[![Slack@- [Queues](#queues)
+    @- [Sets](#sets)
+    @- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go
+/sindresorhus/awesome) Awesome Go
 /sindresorhus/awesome)
 [![Slack@- [Queues](#queues)
     @- [Sets](#sets)
