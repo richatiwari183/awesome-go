@@ -62,6 +62,11 @@
     @- [Text Analysis](#text-analysis)
     @- [Trees](#trees@# Awesome Go
 /sindresorhus/awesome)
+[![Slackm@- [Nullable Types](#nullable-types)@- [Queues](#queues)
+    @- [Sets](#sets)
+    @- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go
+/sindresorhus/awesome)
 [![Slackm@- [Nullable Types](#nullable-types)
     @- [Queues](#queues)
     @- [Sets](#sets)
@@ -160,6 +165,10 @@ Please take a quick gander at the [contribution guidelines](https://github.com/a
   @- [Command Line](#command-line)
     @- [Advanced Console UIs](#advanced-console-uis)
     @- [Standard CLI](#standard-cli)
+  @- [Configuration](#configuration)
+  @- [Continuous Integration](#continuous-integration)
+  @- [CSS Preprocessors](#css-preprocessors)
+  @- [Data Integration Frameworks](#data-integration-frameworks)@- [Standard CLI](#standard-cli)
   @- [Configuration](#configuration)
   @- [Continuous Integration](#continuous-integration)
   @- [CSS Preprocessors](#css-preprocessors)
