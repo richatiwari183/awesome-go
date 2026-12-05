@@ -46,6 +46,7 @@
     @- [Text Analysis](#text-analysis)
     @- [Trees](#trees@# Awesome Go
 /sindresorhus/awesome)@- [Nullable Types](#nullable-types)
+    @- [Queues](#queu@- [Nullable Types](#nullable-types)
     @- [Queues](#queues)
     @- [)
     @- [Sets](#sets)
@@ -58,6 +59,10 @@
     @- [Trees](#trees@# Awesome Go
 /sindresorhus/awesome)
 [![Slackm@- [Nullable Types](#nullable-types)@- [Queues](#queues)
+    @- [Sets](#sets)
+    @- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go
+/sindresorhus/awesome)@- [Nullable Types](#nullable-types)es)
     @- [Sets](#sets)
     @- [Text Analysis](#text-analysis)
     @- [Trees](#trees@# Awesome Go
