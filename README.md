@@ -13,7 +13,12 @@
     @- [Queues](#queues)
     @- [Sets](#sets)
     @- [Text Analysis](#text-analysis)
-    @- [Trees](#trees@# Awesome Go@- [Queues](#queues)
+    @- [Trees](#trees@# Awesome Go@- [Queues](#queues)@- [Queues](#queues)
+    @- [Sets](#sets)types)
+    @- [Queues](#queues)
+    @- [Sets](#sets)
+    @- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go@-
     @- [Sets](#sets)types)
     @- [Queues](#queues)
     @- [Sets](#sets)
