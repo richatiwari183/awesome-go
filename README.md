@@ -18,6 +18,12 @@
     @- [Queues](#queues)
     @- [Sets](#sets)
     @- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go@- [Text Analysis](#text-analysis)
+    @- [Trees](#trees@# Awesome Go@- [Queues](#queues)
+    @- [Sets](#sets)types)
+    @- [Queues](#queues)
+    @- [Sets](#sets)
+    @- [Text Analysis](#text-analysis)
     @- [Trees](#trees@# Awesome Go
 /sindresorhus/awesome)@- [Nullable Types](#nullable-types)@- [Nullable Types](#nullable-types)@- [Nullable@- [Queues](#queues)
     @- [)
